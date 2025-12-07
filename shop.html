@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container-fluid">
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="images/logo.png" style="max-height: 90px;"></a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a a href="shop.html" class="nav-link">Shop</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+        <!-- 🌸 Perfume Shop Section -->
+<div class="shop-section">
+  <h2 class="shop-heading">Our Signature Perfumes</h2>
+
+  <div class="perfume-grid">
+    <!-- Perfume 1 -->
+    <div class="perfume-card">
+      <img src="images/shop1.jpg" alt="Lumière Liquide Perfume">
+      <h3>Lumière Liquide</h3>
+      <p class="price">$89</p>
+<button class="buy-btn" onclick="buyNow('Lumière Liquide', 89, 'A captivating fragrance that embodies luxury and femininity — blending rich floral notes with a soft amber base.', 'images/shop1.jpg')">Buy Now</button>
+
+
+
+    </div>
+
+    <!-- Perfume 2 -->
+    <div class="perfume-card">
+      <img src="images/shop2.jpg" alt="Velvet Bloom Perfume">
+      <h3>Velvet Bloom</h3>
+      <p class="price">$75</p>
+<button class="buy-btn" onclick="buyNow('Velvet Bloom', 75, 'A captivating fragrance that embodies luxury and femininity — blending rich floral notes with a soft amber base.', 'images/shop2.jpg')">Buy Now</button>
+
+    </div>
+<!-- Perfume 3 -->
+<div class="perfume-card">
+  <img src="images/shop3.jpg" alt="Noir Amour Perfume">
+  <h3>Noir Amour</h3>
+  <p class="price">$95</p>
+  <button class="buy-btn" onclick="buyNow('Noir Amour', 95, 'An enchanting blend of dark jasmine, vanilla, and musk — perfect for bold evenings and unforgettable nights.', 'images/shop3.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 4 -->
+<div class="perfume-card">
+  <img src="images/shop4.jpg" alt="Golden Aura Perfume">
+  <h3>Golden Aura</h3>
+  <p class="price">$82</p>
+  <button class="buy-btn" onclick="buyNow('Golden Aura', 82, 'A warm, golden fragrance with notes of honey, amber, and sandalwood — radiating pure elegance.', 'images/shop4.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 5 -->
+<div class="perfume-card">
+  <img src="images/shop5.jpg" alt="Rose Mystique Perfume">
+  <h3>Rose Mystique</h3>
+  <p class="price">$78</p>
+  <button class="buy-btn" onclick="buyNow('Rose Mystique', 78, 'A romantic scent crafted with Bulgarian roses, fresh peonies, and a touch of soft musk.', 'images/shop5.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 6 -->
+<div class="perfume-card">
+  <img src="images/s6.jpg" alt="Amber Essence Perfume">
+  <h3>Amber Essence</h3>
+  <p class="price">$88</p>
+  <button class="buy-btn" onclick="buyNow('Amber Essence', 88, 'A sensual amber-based fragrance with subtle hints of vanilla and patchouli, designed for deep warmth.', 'images/s6.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 7 -->
+<div class="perfume-card">
+  <img src="images/s7.jpg" alt="Moonlit Grace Perfume">
+  <h3>Moonlit Grace</h3>
+  <p class="price">$84</p>
+  <button class="buy-btn" onclick="buyNow('Moonlit Grace', 84, 'Soft and serene, with lavender and white musk — capturing the calm glow of moonlight.', 'images/s7.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 8 -->
+<div class="perfume-card">
+  <img src="images/s8.jpg" alt="Crimson Desire Perfume">
+  <h3>Crimson Desire</h3>
+  <p class="price">$92</p>
+  <button class="buy-btn" onclick="buyNow('Crimson Desire', 92, 'A passionate composition of red berries, jasmine, and smoky wood — bold yet irresistibly feminine.', 'images/s8.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 9 -->
+<div class="perfume-card">
+  <img src="images/s9.jpg" alt="Serene Petals Perfume">
+  <h3>Serene Petals</h3>
+  <p class="price">$79</p>
+  <button class="buy-btn" onclick="buyNow('Serene Petals', 79, 'A graceful floral perfume blending lilies, gardenia, and a whisper of powdery vanilla.', 'images/s9.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 10 -->
+<div class="perfume-card">
+  <img src="images/s10.jpg" alt="Celestial Bloom Perfume">
+  <h3>Celestial Bloom</h3>
+  <p class="price">$90</p>
+  <button class="buy-btn" onclick="buyNow('Celestial Bloom', 90, 'Radiant and bright — jasmine, bergamot, and white amber in a heavenly harmony.', 'images/s10.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 11 -->
+<div class="perfume-card">
+  <img src="images/s11.jpg" alt="Velvet Rose Perfume">
+  <h3>Velvet Rose</h3>
+  <p class="price">$85</p>
+  <button class="buy-btn" onclick="buyNow('Velvet Rose', 85, 'A silky rose scent enriched with delicate oud and a hint of creamy sandalwood.', 'images/s11.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 12 -->
+<div class="perfume-card">
+  <img src="images/s12.jpg" alt="Lush Harmony Perfume">
+  <h3>Lush Harmony</h3>
+  <p class="price">$80</p>
+  <button class="buy-btn" onclick="buyNow('Lush Harmony', 80, 'Balanced notes of citrus, rosewood, and musk — an everyday fragrance of effortless charm.', 'images/s12.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 13 -->
+<div class="perfume-card">
+  <img src="images/s13.jpg" alt="Enchanted Mist Perfume">
+  <h3>Enchanted Mist</h3>
+  <p class="price">$94</p>
+  <button class="buy-btn" onclick="buyNow('Enchanted Mist', 94, 'Mysterious and alluring — wild berries, soft jasmine, and midnight woods.', 'images/s13.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 14 -->
+<div class="perfume-card">
+  <img src="images/s14.jpg" alt="Pure Elegance Perfume">
+  <h3>Pure Elegance</h3>
+  <p class="price">$86</p>
+  <button class="buy-btn" onclick="buyNow('Pure Elegance', 86, 'Crisp pear, white rose, and subtle musk — timeless sophistication in a bottle.', 'images/s14.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 15 -->
+<div class="perfume-card">
+  <img src="images/s15.jpg" alt="Twilight Whisper Perfume">
+  <h3>Twilight Whisper</h3>
+  <p class="price">$91</p>
+  <button class="buy-btn" onclick="buyNow('Twilight Whisper', 91, 'Evening-inspired scent of plum, iris, and patchouli — calm, deep, and unforgettable.', 'images/s15.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 16 -->
+<div class="perfume-card">
+  <img src="images/s16.jpg" alt="Opal Dream Perfume">
+  <h3>Opal Dream</h3>
+  <p class="price">$83</p>
+  <button class="buy-btn" onclick="buyNow('Opal Dream', 83, 'A dreamy fusion of white florals, coconut, and amber for an airy, luminous aura.', 'images/s16.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 17 -->
+<div class="perfume-card">
+  <img src="images/s17.jpg" alt="Secret Garden Perfume">
+  <h3>Secret Garden</h3>
+  <p class="price">$87</p>
+  <button class="buy-btn" onclick="buyNow('Secret Garden', 87, 'A bouquet of roses, jasmine, and fresh greenery — a fragrance that feels like spring.', 'images/s17.jpg')">Buy Now</button>
+</div>
+
+<!-- Perfume 18 -->
+<div class="perfume-card">
+  <img src="images/s18.jpg" alt="Crystal Noir Perfume">
+  <h3>Crystal Noir</h3>
+  <p class="price">$96</p>
+  <button class="buy-btn" onclick="buyNow('Crystal Noir', 96, 'Dark and dazzling — blackcurrant, vanilla, and smoky amber for a mysterious edge.', 'images/s18.jpg')">Buy Now</button>
+</div>
+
+
+  </div>
+</div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+  function buyNow(name, price, desc, img) {
+    localStorage.setItem("productName", name);
+    localStorage.setItem("productPrice", price);
+    localStorage.setItem("productDesc", desc);
+    localStorage.setItem("productImg", img);
+    window.location.href = "buynow.html";
+  }
+</script>
+<footer style="background-color: #22222269; color: #ffffffd0; text-align: center; padding: 20px 0;">
+  <p>&copy; Maison D’Arôme. All rights reserved.</p>
+  <div style="margin-top: 10px;">
+    <a href="#" style="color: #ffcc00a9; margin: 0 10px; text-decoration: none;">Facebook</a> |
+    <a href="#" style="color: #ffcc00a9; margin: 0 10px; text-decoration: none;">Instagram</a> |
+    <a href="#" style="color: #ffcc00a9; margin: 0 10px; text-decoration: none;">Twitter</a>
+  </div>
+</footer>
+</body>
+</html>

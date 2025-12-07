@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Essence of Elegance</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* General Theme */
+    body {
+
+      background-color: #4a044e;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    /* Hero Section */
+    .contact-hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/contact-bg.jpg') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .contact-hero h1 {
+      font-size: 3.5rem;
+      letter-spacing: 1px;
+      color: #ffcc00;
+      font-family: 'RusticRoadway', cursive;
+      animation: fadeInDown 1.5s ease;
+    }
+
+    .contact-hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 10px auto 0;
+      opacity: 0.9;
+      animation: fadeIn 2s ease;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      position: relative;
+      padding: 80px 0;
+      background: radial-gradient(circle at center, #6a097d, #2c003e);
+      overflow: hidden;
+    }
+
+    .contact-container {
+      max-width: 950px;
+      margin: 0 auto;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 50px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .contact-container h2 {
+      text-align: center;
+      color: #ffcc00;
+      font-weight: 600;
+      margin-bottom: 30px;
+      font-size: 2rem;
+        
+  font-family: 'CharlesElegant', serif;
+    }
+
+    .form-label {
+      color: #f4e5f7;
+      font-weight: 500;
+        
+  font-family: 'CharlesElegant', serif;
+    }
+
+    .form-control {
+      border: none;
+      border-radius: 10px;
+      padding: 12px;
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+    }
+
+    .form-control:focus {
+      background: rgba(255,255,255,0.3);
+      outline: none;
+      box-shadow: 0 0 10px #ffcc00;
+    }
+
+    .btn-custom {
+      background-color: #ffcc00;
+      border: none;
+      color: #2c003e;
+      font-weight: bold;
+      padding: 12px 35px;
+      border-radius: 50px;
+      transition: 0.4s;
+        
+  font-family: 'CharlesElegant', serif;
+    }
+
+    .btn-custom:hover {
+      background-color: #fff;
+      color: #4a044e;
+      box-shadow: 0 0 15px #ffcc00;
+    }
+
+    /* Info Box */
+    .contact-info {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .contact-info p {
+      margin: 6px 0;
+      font-size: 1rem;
+      color: #f5f5f5;
+    }
+
+    /* Floating decorative circles */
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 204, 0, 0.2);
+      animation: float 10s infinite ease-in-out;
+      z-index: 0;
+    }
+
+    .circle.one { width: 120px; height: 120px; top: 10%; left: 15%; }
+    .circle.two { width: 200px; height: 200px; bottom: 15%; right: 10%; }
+    .circle.three { width: 80px; height: 80px; top: 50%; right: 30%; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1c001e;
+      color: #ffffffd0;
+      text-align: center;
+      padding: 25px 0;
+      margin-top: 80px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    footer a {
+      color: #ffcc00a9;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      color: #ffcc00;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+    <div class="container-fluid px-5">
+      <a class="navbar-brand" href="#"><img src="images/logo.png" style="max-height: 80px;"></a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="contact-hero">
+    <div>
+      <h1>Let’s Connect</h1>
+      <p>Have a question, idea, or fragrance story to share? We’d love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="circle one"></div>
+    <div class="circle two"></div>
+    <div class="circle three"></div>
+
+    <div class="contact-container">
+      <h2>Send Us a Message</h2>
+      <form action="send_message.php" method="POST">
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email Address</label>
+          <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Your Message</label>
+          <textarea name="message" class="form-control" rows="5" placeholder="Type your message..." required></textarea>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="btn-custom">Send Message</button>
+        </div>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> support@essenceofelegance.com</p>
+        <p><strong>Phone:</strong> +92 300 1234567</p>
+        <p><strong>Address:</strong> Karachi, Pakistan</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; Maison D’Arôme. All rights reserved.</p>
+    <div>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>

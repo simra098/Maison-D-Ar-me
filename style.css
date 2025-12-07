@@ -1,0 +1,559 @@
+
+@font-face {
+    font-family: 'RusticRoadway'; /* The name you will use to reference this font */
+    src: url('font/RusticRoadway.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'CharlesElegant';
+    src: url('font/CharlesElegant-ThinItalic.ttf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+body{
+
+ 
+    background: #26224a;
+background: linear-gradient(90deg, rgba(38, 34, 74, 1) 0%, rgba(59, 15, 48, 1) 54%, rgba(18, 0, 64, 1) 100%);
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+.navbar {
+    position: absolute;      /* Float it over video */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.041); /* Slight transparent tint */
+    z-index: 10;                   /* Stay above video */
+    padding: 10px 0;
+}
+
+/* Navbar text color */
+.navbar-nav .nav-link {
+    color: #fff !important;
+    margin-right: 30px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+       font-family: 'RusticRoadway', cursive, sans-serif;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffd700 !important;
+}
+
+/* Logo brightness fix */
+.navbar-brand img {
+    filter: brightness(1.2);
+}
+/* cards */
+
+/* Slider container */
+.slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  gap: 20px;
+  position: relative;
+}
+
+/* Card styling */
+.card {
+  width: 20rem;
+  height: 25rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8); /* BIG shadow */
+
+}
+
+/* Card image */
+.card img {
+  display: block;
+  margin: 40px auto 0;
+  opacity: 0.8;
+  width: 18rem;
+  border-radius: 10px;
+}
+
+/* Animation for cards coming from right */
+@keyframes slideIn {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+
+
+/* Animation for headline appearing */
+@keyframes fadeInText {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Show h1 after cards disappear */
+@keyframes showText {}
+/* CATEGORY TITLE */
+.category h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: #f7e6c4;
+}
+.category h6 {
+    font-size: clamp(1rem, 2.2vw, 1.3rem);
+    color: #d4a373;
+}
+
+/* CARD */
+.perfume-card {
+    background-color: #3b05507e;
+    border-radius: 15px;
+    border: none;
+    overflow: hidden;
+    transition: 0.3s;
+    height:100%;
+
+ 
+}
+
+.perfume-card:hover {
+    transform: translateY(-6px);
+}
+
+/* RESPONSIVE CARD IMAGE */
+.card-img-custom {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4; 
+    object-fit: cover;
+    display: block;
+}
+
+/* TEXT INSIDE CARD */
+.card-link-custom {
+    font-weight: 600;
+    color: #f7e6c4;
+    text-decoration: none;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+}
+
+.price-custom {
+    color: #d4a373;
+    font-weight: 700;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.stars-custom {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    color: gold;
+}
+
+
+.slider .card-body a{
+  text-decoration: none;
+  color:whitesmoke;
+  font-size: 25px;
+
+  font-family: 'CharlesElegant', serif;
+}
+.brand-story {
+  background: #f5f0eb;
+  padding: 90px 0;
+  margin-top: 120px;
+}
+
+.brand-heading {
+  font-family: 'RusticRoadway';
+  font-size: 45px;
+  font-weight: 600;
+  padding:10px;
+  color: #4a3c31;
+  border-top: 2px solid #0000007e;
+}
+
+.brand-text {
+  max-width: 720px;
+  margin: auto;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #6b5a4a;
+  font-family: "Georgia", serif;
+}
+
+.brand-text span {
+  color: #b79c75;
+  font-weight: 600;
+}
+
+
+/* ---- Layout ---- */
+.reviews-section {
+  text-align: center;
+  padding: 40px 20px;
+  color: #f9f9f9;
+
+}
+
+.review-heading {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #fff;
+  letter-spacing: 1px;
+  font-family: 'RusticRoadway';
+}
+
+/* ---- Add Review Form ---- */
+.add-review {
+  margin: 20px auto 40px;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.add-review input,
+.add-review textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  outline: none;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  
+  font-family: 'CharlesElegant', serif;
+
+}
+
+.add-review button {
+  background: #f0c040;
+  color: #333;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  
+  font-family: 'CharlesElegant', serif;
+
+}
+
+.add-review button:hover {
+  background: #ffd966;
+  
+}
+
+/* ---- Star Selection ---- */
+.stars-input .star {
+  color: #bbb;
+  font-size: 24px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.stars-input .star.selected {
+  color: #f0c040;
+}
+
+/* ---- Reviews Slider ---- */
+.slider-container {
+  overflow: hidden;
+  position: relative;
+  width: 90%;
+  margin: auto;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 1s ease-in-out;
+}
+
+.review-card {
+  flex: 0 0 30%;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 10px;
+  padding: 20px;
+  border-radius: 15px;
+  min-height: 150px;
+  color: #fff;
+  font-size: 0.95rem;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  
+  font-family: 'CharlesElegant', serif;
+
+}
+
+.review-card span {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.stars {
+  color: #f0c040;
+  margin-bottom: 10px;
+}
+
+/* ---- Fade Left Animation ---- */
+@keyframes fadeLeft {
+  0% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(-100%); }
+}
+/* shop */
+.shop-section {
+  padding: 190px 30px;
+  text-align: center;
+  color: #fff;
+
+}
+
+.shop-heading {
+  font-size: 2.3rem;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+
+  color: #fff;
+   font-family: 'RusticRoadway', cursive, sans-serif;
+}
+
+/* Perfume Grid */
+.perfume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.perfume-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 240px;
+  backdrop-filter: blur(10px);
+}
+
+.perfume-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+}
+
+.perfume-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.perfume-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.price {
+  font-size: 1rem;
+  color: #f0c040;
+  margin-bottom: 15px;
+}
+
+.buy-btn {
+  background: linear-gradient(90deg, #f0c040, #ffd966);
+  color: #333;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+
+
+/* Hero Section */
+.about-hero {
+  position: relative;
+  height: 80vh;
+  background: url('images/about-bg.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.about-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+.about-hero .hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.about-hero h1 {
+  font-size: 4rem;
+  font-family: 'RusticRoadway';
+  letter-spacing: 2px;
+}
+
+.about-hero p {
+  font-family: 'CharlesElegant';
+  font-size: 1.3rem;
+  margin-top: 15px;
+  color: #f5e6c5;
+}
+
+/* About Content */
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 10%;
+  gap: 50px;
+  color: #fff;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 320px;
+}
+
+.about-text h2 {
+  font-family: 'RusticRoadway';
+  font-size: 2.5rem;
+  color: #f0c040;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-family: 'CharlesElegant';
+  line-height: 1.9;
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+  color: #e9e6e6;
+}
+
+.about-text span {
+  color: #ffd966;
+  font-weight: bold;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  width: 90%;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+}
+
+/* Mission Section */
+.mission-section {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 80px 10%;
+  text-align: center;
+  color: #fff;
+  border-top: 2px solid #cccccc7e;
+}
+
+.mission-section h2 {
+  font-family: 'RusticRoadway';
+  font-size: 2.5rem;
+  color: #f0c040;
+}
+
+.mission-section p {
+  font-family: 'CharlesElegant';
+  max-width: 700px;
+  margin: 20px auto 0;
+  line-height: 1.9;
+}
+
+/* Team Section */
+.team-section {
+  padding: 100px 10%;
+  text-align: center;
+  color: #fff;
+}
+
+.team-section h2 {
+  font-family: 'RusticRoadway';
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #ffd966;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.team-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 20px;
+  width: 250px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+}
+
+.team-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.team-card h3 {
+  font-family: 'RusticRoadway';
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.team-card p {
+  font-family: 'CharlesElegant';
+  font-size: 0.95rem;
+  color: #ddd;
+}

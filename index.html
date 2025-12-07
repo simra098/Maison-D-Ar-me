@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <title>Maison D’Arôme</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* INTRO */
+:root {
+    --water-color: #34063a6e;
+    --bottle-color: #f7e6c4;
+    --gold-color: #d4af37;
+    --background-color: #3b05507e;
+    --animation-duration: 4s;
+    --delay-bottle-rise: 0.5s;
+    --delay-text-fade: 3s;
+}
+
+/* MAIN SECTION */
+.perfume-ad {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--background-color);
+    font-family: 'RusticRoadway', cursive, sans-serif;
+}
+
+/* BACKGROUND VIDEO */
+.background-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.8;
+}
+
+/* TEXT IN CENTER BEHIND THE BOTTLE */
+.brand-text-container {
+    position: absolute;
+    z-index: 1;              /* BEHIND BOTTLE */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* RESPONSIVE CENTER TEXT */
+.brand-name {
+    font-size: clamp(2rem, 6vw, 4.5rem);
+    color: var(--gold-color);
+    text-shadow: 0 0 10px rgba(19, 15, 15, 0.7);
+
+    opacity: 0;
+    animation: textFadeIn 2s ease-out var(--delay-text-fade) forwards;
+}
+
+/* BOTTLE ABOVE TEXT */
+.bottle-container {
+    position: absolute;
+    bottom: -20vh;
+    z-index: 2;             /* IN FRONT OF TEXT */
+    animation: bottleRise var(--animation-duration) ease-out var(--delay-bottle-rise) forwards;
+}
+
+/* RESPONSIVE BOTTLE */
+.perfume-image {
+    width: clamp(180px, 30vw, 420px);
+    height: auto;
+    filter: drop-shadow(0px 20px 30px rgba(0,0,0,0.25));
+    -webkit-box-reflect: below 0px linear-gradient(transparent, rgba(255,255,255,0.2));
+}
+
+/* ANIMATIONS */
+@keyframes bottleRise {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-25vh); }
+    100% { transform: translateY(-18vh); }
+}
+
+@keyframes textFadeIn {
+    0% { opacity: 0; letter-spacing: .8em; filter: blur(10px); }
+    100% { opacity: 1; letter-spacing: .4em; filter: blur(0); }
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 600px) {
+    .bottle-container { bottom: -12vh; }
+    @keyframes bottleRise {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-20vh); }
+        100% { transform: translateY(-12vh); }
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- INTRO -->
+<div class="perfume-ad">
+    <video autoplay muted loop playsinline class="background-video">
+        <source src="images/7565814-hd_2048_1080_25fps.mp4" type="video/mp4">
+    </video>
+
+    <div class="bottle-container">
+        <img src="images/unnamed-removebg-preview.png" alt="Perfume Bottle" class="perfume-image">
+    </div>
+
+    <div class="brand-text-container">
+        <h1 class="brand-name">MaisonD’Arôme</h1>
+    </div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="images/logo.png" style="max-height: 90px;"></a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a a href="shop.html" class="nav-link">Shop</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<br><br>
+
+<div class="container">
+
+<!-- CATEGORY SECTION -->
+<div class="container py-5">
+
+    <!-- CATEGORY TITLE -->
+    <div class="category text-center mb-4">
+        <h1>Les Essences Florales</h1>
+        <h6>The poetry of flowers, bottled with elegance.</h6>
+    </div>
+
+    <!-- RESPONSIVE ROW -->
+    <div class="row g-4 justify-content-center">
+
+        <div class="col-lg-4 col-md-6 col-sm-10">
+            <div class="card perfume-card text-center">
+                <img src="images/p1.jpg" class="img-fluid card-img-custom" alt="">
+                <div class="card-body">
+                    <a href="#" class="card-link-custom">Rosée de Minuit</a>
+                    <p class="price-custom">Rs. 3,500</p>
+                    <div class="stars-custom">★ ★ ★ ★ ☆</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-10">
+            <div class="card perfume-card text-center">
+                <img src="images/p2.webp" class="img-fluid card-img-custom" alt="">
+                <div class="card-body">
+                    <a href="#" class="card-link-custom">Rosée de Minuit</a>
+                    <p class="price-custom">Rs. 3,500</p>
+                    <div class="stars-custom">★ ★ ★ ★ ☆</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-10">
+            <div class="card perfume-card text-center">
+                <img src="images/p1.jpg" class="img-fluid card-img-custom" alt="">
+                <div class="card-body">
+                    <a href="#" class="card-link-custom">Rosée de Minuit</a>
+                    <p class="price-custom">Rs. 3,500</p>
+                    <div class="stars-custom">★ ★ ★ ★ ☆</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<br><br>
+
+<!-- BRAND STORY SECTION -->
+<section class="brand-story py-5">
+  <div class="container text-center">
+    
+    <h1 class="brand-heading">The Art of Scent</h1>
+    <p class="brand-text mt-4">
+      At <span>MaisonD’Arôme</span>, every fragrance is crafted as a memory — warm, intimate, and everlasting.  
+      We believe a perfume is not just a scent, but a feeling that travels with you.  
+      Our blends are composed using fine perfume oils, curated with passion, delicacy, and soul.  
+      Each aroma is born from stories of timeless elegance, quiet confidence, and unforgettable presence.
+    </p>
+
+  </div>
+</section>
+<!-- Customer Reviews Section -->
+<div class="reviews-section">
+  <h2 class="review-heading">Customer Reviews</h2>
+
+  <!-- Add Review Form -->
+  <div class="add-review">
+    <input type="text" id="name" placeholder="Your Name" />
+    <textarea id="review" placeholder="Write your review..."></textarea>
+    <div class="stars-input">
+      <span class="star" data-value="1">★</span>
+      <span class="star" data-value="2">★</span>
+      <span class="star" data-value="3">★</span>
+      <span class="star" data-value="4">★</span>
+      <span class="star" data-value="5">★</span>
+    </div>
+    <button id="submitReview">Submit Review</button>
+  </div>
+
+  <!-- Reviews Slider -->
+  <div class="slider-container">
+    <div class="slider-track" id="reviewsContainer"></div>
+  </div>
+</div>
+<script>
+const stars = document.querySelectorAll(".stars-input .star");
+let selectedRating = 0;
+
+// Handle star rating selection
+stars.forEach(star => {
+  star.addEventListener("click", () => {
+    selectedRating = star.getAttribute("data-value");
+    stars.forEach(s => s.classList.remove("selected"));
+    for (let i = 0; i < selectedRating; i++) {
+      stars[i].classList.add("selected");
+    }
+  });
+});
+
+const reviewsContainer = document.getElementById("reviewsContainer");
+const submitBtn = document.getElementById("submitReview");
+
+let reviews = JSON.parse(localStorage.getItem("reviews")) || [];
+let currentIndex = 0;
+
+// Add new review
+submitBtn.addEventListener("click", () => {
+  const name = document.getElementById("name").value.trim();
+  const review = document.getElementById("review").value.trim();
+
+  if (!name || !review || selectedRating === 0) {
+    alert("Please fill all fields and select a rating.");
+    return;
+  }
+
+  const newReview = { name, review, rating: selectedRating };
+  reviews.push(newReview);
+  localStorage.setItem("reviews", JSON.stringify(reviews));
+
+  // Clear form
+  document.getElementById("name").value = "";
+  document.getElementById("review").value = "";
+  stars.forEach(s => s.classList.remove("selected"));
+  selectedRating = 0;
+
+  renderReviews();
+});
+
+// Render reviews (3 at a time)
+function renderReviews() {
+  if (reviews.length === 0) {
+    reviewsContainer.innerHTML = `<p style="color:#ddd; width:100%;">No reviews yet. Be the first to review!</p>`;
+    return;
+  }
+
+  const visibleReviews = reviews.slice(currentIndex, currentIndex + 3);
+  reviewsContainer.innerHTML = visibleReviews.map(r => `
+    <div class="review-card">
+      <div class="stars">${"★".repeat(r.rating)}${"☆".repeat(5 - r.rating)}</div>
+      “${r.review}”
+      <span>- ${r.name}</span>
+    </div>
+  `).join("");
+}
+
+// Auto fade and switch reviews
+setInterval(() => {
+  if (reviews.length > 3) {
+    reviewsContainer.style.animation = "fadeLeft 1s forwards";
+    setTimeout(() => {
+      reviewsContainer.style.animation = "";
+      currentIndex = (currentIndex + 3) % reviews.length;
+      renderReviews();
+    }, 1000);
+  }
+}, 5000);
+
+// Load reviews on page load
+window.addEventListener("load", renderReviews);
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<footer style="background-color: #22222269; color: #ffffffd0; text-align: center; padding: 20px 0;">
+  <p>&copy; Maison D’Arôme. All rights reserved.</p>
+  <div style="margin-top: 10px;">
+    <a href="#" style="color: #ffcc00a9; margin: 0 10px; text-decoration: none;">Facebook</a> |
+    <a href="#" style="color: #ffcc00a9; margin: 0 10px; text-decoration: none;">Instagram</a> |
+    <a href="#" style="color: #ffcc00a9; margin: 0 10px; text-decoration: none;">Twitter</a>
+  </div>
+</footer>
+</body>
+</html>
